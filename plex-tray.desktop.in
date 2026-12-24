@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Plex na bandeja
+Exec=/usr/bin/python3 "@APP_DIR@/tray.py"
+Icon=@APP_DIR@/plex.svg
+Terminal=false
+Categories=AudioVideo;
